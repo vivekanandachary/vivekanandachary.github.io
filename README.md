@@ -1,1 +1,0 @@
-# vivekanandachary.github.io
